@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@import "@heroui/styles";
+
+.container {
+    width : 80vw;
+    height : 90vh;
+    border-radius : 5px;
+}
